@@ -27,9 +27,9 @@ The bundle below was collected on the machine this was written on, with
 
 ```
 $ boxline /tmp/case.tar.gz | head -3
-2026-12-24 10:28:00Z  raw/recentbins/recent.txt:2  -rwxr-xr-x 2026-12-24 10:28 /usr/local/bin/agent-exec-server
-2026-12-24 10:29:00Z  raw/recentbins/recent.txt:1  -rwxr-xr-x 2026-12-24 10:29 /usr/local/bin/tools
-2026-12-24 10:36:00Z  raw/logins/last.txt:2  wtmp begins Thu Dec 24 10:36:59 2026
+2026-12-24 10:28:00Z  raw/recentbins/recent.txt:4  -rwxr-xr-x 2026-12-24 10:28 /usr/local/bin/agent-exec-server
+2026-12-24 10:29:00Z  raw/recentbins/recent.txt:3  -rwxr-xr-x 2026-12-24 10:29 /usr/local/bin/tools
+2026-12-24 10:36:00Z  raw/logins/last.txt:4  wtmp begins Thu Dec 24 10:36:59 2026
 ```
 
 and what it says about itself, on stderr so stdout stays pipeable:
